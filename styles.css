@@ -145,7 +145,7 @@ a { color: inherit; }
   margin: 0 0 12px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--turquoise-ink);
+  color: var(--turquoise);
 }
 
 .card h2 { font-size: 28px; line-height: 1.15; margin-bottom: 12px; }
