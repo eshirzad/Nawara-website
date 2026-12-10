@@ -37,9 +37,9 @@ a { color: inherit; }
 }
 
 /* Header + hero */
-.hero-band { background: var(--carbon); color: var(--off-white); }
-
-.nav-band { background: linear-gradient(90deg, var(--vampire) 0%, var(--carbon) 100%); }
+.hero-band,
+.footer-band { background: linear-gradient(90deg, var(--vampire) 0%, var(--carbon) 100%); }
+.hero-band { color: var(--off-white); }
 
 .nav {
   display: flex;
@@ -120,7 +120,7 @@ a { color: inherit; }
 .card p:last-child { margin: 0; color: var(--body); }
 
 /* Footer */
-.footer-band { background: var(--carbon); color: var(--muted-on-dark); }
+.footer-band { color: var(--muted-on-dark); }
 
 .footer {
   display: flex;
