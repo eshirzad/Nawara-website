@@ -71,6 +71,13 @@ a { color: inherit; }
   max-width: 760px;
 }
 
+.ai-tilt {
+  display: inline-block;
+  transform: skewX(-12deg);
+  transform-origin: bottom left;
+  margin-right: 0.08em;
+}
+
 .lede {
   margin: 22px 0 32px;
   font-size: 19px;
