@@ -80,7 +80,14 @@ a { color: inherit; }
   max-width: 900px;
 }
 
-.hero h1 .accent { color: var(--turquoise); }
+.hero h1 .accent {
+  display: inline-block;
+  color: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 
 .ai-tilt {
   display: inline-block;
@@ -100,7 +107,7 @@ a { color: inherit; }
 .btn {
   display: inline-flex;
   align-items: center;
-  background: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
   color: var(--carbon);
   text-decoration: none;
   font-weight: 600;
@@ -114,16 +121,11 @@ a { color: inherit; }
 .arrow { font-size: 0.95em; }
 
 /* Services */
-.divider {
-  border: 0;
-  border-top: 1px solid #2A3846;
-  margin: 72px 0 56px;
-}
-
 .services {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 24px;
+  padding-block: 80px;
 }
 
 .card {
@@ -163,7 +165,7 @@ a { color: inherit; }
 @media (max-width: 600px) {
   .hero { padding-block: 40px 64px; }
   .card { padding: 28px; }
-  .divider { margin: 56px 0 40px; }
+  .services { padding-block: 56px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
