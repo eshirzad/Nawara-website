@@ -71,7 +71,14 @@ a { color: inherit; }
   max-width: 760px;
 }
 
-.hero h1 .accent { color: var(--turquoise); }
+.hero h1 .accent {
+  display: inline-block;
+  color: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 
 .ai-tilt {
   display: inline-block;
