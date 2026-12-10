@@ -71,6 +71,8 @@ a { color: inherit; }
   max-width: 760px;
 }
 
+.hero h1 .accent { color: var(--turquoise); }
+
 .ai-tilt {
   display: inline-block;
   transform: skewX(-12deg);
