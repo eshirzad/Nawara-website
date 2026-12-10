@@ -65,8 +65,13 @@ a { color: inherit; }
 .hero { padding-block: 64px 96px; }
 
 .kicker {
+  display: inline-block;
   margin: 0 0 18px;
   color: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 15px;
   font-weight: 600;
   letter-spacing: 0.06em;
