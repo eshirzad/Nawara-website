@@ -1,4 +1,5 @@
 :root {
+  --vampire: #080808;
   --carbon: #101820;
   --turquoise: #2DD4BF;
   --turquoise-ink: #0f8a79;
@@ -37,6 +38,8 @@ a { color: inherit; }
 
 /* Header + hero */
 .hero-band { background: var(--carbon); color: var(--off-white); }
+
+.nav-band { background: linear-gradient(90deg, var(--vampire) 0%, var(--carbon) 100%); }
 
 .nav {
   display: flex;
