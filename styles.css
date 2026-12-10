@@ -89,7 +89,7 @@ a { color: inherit; }
 .btn {
   display: inline-flex;
   align-items: center;
-  background: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
   color: var(--carbon);
   text-decoration: none;
   font-weight: 600;
