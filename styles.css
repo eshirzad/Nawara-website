@@ -64,11 +64,25 @@ a { color: inherit; }
 
 .hero { padding-block: 64px 96px; }
 
+.kicker {
+  display: inline-block;
+  margin: 0 0 18px;
+  color: var(--turquoise);
+  background: linear-gradient(90deg, var(--turquoise) 0%, var(--slate) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 .hero h1 {
   font-size: clamp(36px, 6vw, 56px);
   line-height: 1.05;
   letter-spacing: -0.5px;
-  max-width: 760px;
+  max-width: 900px;
 }
 
 .hero h1 .accent {
@@ -108,7 +122,8 @@ a { color: inherit; }
 .btn:hover { filter: brightness(1.06); }
 .btn:focus-visible, a:focus-visible { outline: 2px solid var(--turquoise); outline-offset: 3px; }
 .btn-small { font-size: 15px; padding: 12px 18px; min-height: 44px; }
-.btn-large { font-size: 17px; padding: 16px 26px; min-height: 52px; }
+.btn-large { font-size: 17px; padding: 16px 26px; min-height: 52px; gap: 10px; }
+.arrow { font-size: 0.95em; }
 
 /* Services */
 .services {
@@ -120,6 +135,7 @@ a { color: inherit; }
 
 .card {
   background: #fff;
+  color: var(--carbon);
   border: 1px solid var(--line);
   border-radius: 16px;
   padding: 36px;
@@ -129,7 +145,7 @@ a { color: inherit; }
   margin: 0 0 12px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--turquoise-ink);
+  color: var(--turquoise);
 }
 
 .card h2 { font-size: 28px; line-height: 1.15; margin-bottom: 12px; }
