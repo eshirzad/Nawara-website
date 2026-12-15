@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1280" viewBox="0 0 1160 1280"><rect width="1160" height="1280" rx="0" fill="#0f1418"/><g transform="translate(451 258)">
+  <defs>
+    <linearGradient id="front1" x1="28" y1="8" x2="170" y2="262" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35d5c8"/><stop offset="1" stop-color="#10aaa5"/>
+    </linearGradient>
+    <linearGradient id="middle1" x1="191" y1="182" x2="146" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#249495"/><stop offset="1" stop-color="#38717e"/>
+    </linearGradient>
+  </defs>
+  <path d="M167 327H232L209 426L144 438Z" fill="#566b77"/>
+  <path d="M152 182H243L190 361H106Z" fill="url(#middle1)"/>
+  <path d="M27 8H206L164 263H8Z" fill="url(#front1)"/>
+</g><text x="589" y="836" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-weight="700" font-size="86" letter-spacing="18" textLength="780" lengthAdjust="spacingAndGlyphs" fill="#e7f3f3">NAWARA LABS</text><text x="582.5" y="914" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-weight="400" font-size="32" letter-spacing="5" textLength="560" lengthAdjust="spacingAndGlyphs" fill="#e7f3f3">WHERE NEW TAKES SHAPE</text><text x="584" y="980" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-weight="400" font-size="27" letter-spacing="8" textLength="332" lengthAdjust="spacingAndGlyphs" fill="#9db5ba">AI AUTOMATION</text></svg>
